@@ -1,0 +1,20 @@
+{
+  "name": "scraper-interbank-env",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.744.0",
+    "@sparticuz/chromium": "^132.0.0",
+    "@supabase/supabase-js": "^2.48.1",
+    "dotenv": "^16.4.7",
+    "playwright": "^1.50.1",
+    "playwright-core": "^1.50.1"
+  }
+}
